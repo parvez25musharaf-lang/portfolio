@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parvez Musharraf | Software Developer & Aspiring Data Analyst</title>
+  <meta name="description" content="Portfolio of Parvez Musharraf - BCA Student, Aspiring Python Developer, and Data Analytics Learner. Eager to contribute and grow in entry-level development roles.">
+  <meta name="keywords" content="Parvez Musharraf, Fresher Developer, Python Developer Fresher, Entry-Level Developer, BCA Student, Raichur">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Devicon CDN for Tech Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       BACKGROUND GRID & GLOW ORBS (Light Theme)
+       ========================================== -->
+  <div class="ambient-bg">
+    <div class="grid-overlay"></div>
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+  </div>
+
+  <!-- ==========================================
+       STICKY NAVIGATION
+       ========================================== -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        PM<span class="logo-code">()</span>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#why-hire" class="nav-link">Why Choose Me</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      
+      <div class="mobile-nav-toggle" id="mobile-toggle">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       HERO SECTION (Vibrant Bright Layout)
+       ========================================== -->
+  <section id="home" class="hero">
+    <div class="container grid hero-grid">
+      <div class="hero-content">
+        <div class="hero-tagline">
+          <span class="hero-pulse-dot"></span>
+          <span>Eager to Learn & Contribute</span>
+        </div>
+        <h1 class="hero-title">
+          Hi, I'm <br>
+          <span class="hero-gradient-text">Parvez Musharraf</span>
+        </h1>
+        <div class="hero-typing-wrap">
+          <span>I'm a </span><span id="typing-text"></span><span class="typing-cursor">|</span>
+        </div>
+        <p class="hero-desc">
+          I am a passionate BCA student exploring Python, SQL, Web Development, and Data Analytics. I enjoy building practical projects, learning new technologies, and solving real-world problems. I am currently seeking an opportunity where I can learn, contribute, and grow as a software professional.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            <span>View Projects</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            <span>Contact Me</span>
+            <i class="fas fa-envelope"></i>
+          </a>
+          <button class="btn btn-secondary btn-disabled" disabled>
+            <span>Download Resume</span>
+            <i class="fas fa-download"></i>
+          </button>
+        </div>
+      </div>
+      
+      <div class="hero-visual">
+        <!-- Light Terminal Mockup Window -->
+        <div class="code-window">
+          <div class="code-header">
+            <span class="dot-btn dot-close"></span>
+            <span class="dot-btn dot-minimize"></span>
+            <span class="dot-btn dot-expand"></span>
+            <span class="code-title">fresher_profile.py</span>
+          </div>
+          <div class="code-body">
+            <p class="code-comment"># Motivated Entry-Level Developer Profile</p>
+            <p><span class="code-keyword">class</span> <span class="code-class">FresherDeveloper</span>:</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">def</span> <span class="code-class">__init__</span>(self):</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.name = <span class="code-string">"Parvez Musharraf"</span></p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.education = <span class="code-string">"BCA Student"</span></p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.core_focus = [<span class="code-string">"Python"</span>, <span class="code-string">"SQL"</span>, <span class="code-string">"Web Dev"</span>]</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.goal = <span class="code-string">"Build practical software"</span></p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.ready_to_learn = <span class="code-keyword">True</span></p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.adaptable = <span class="code-keyword">True</span></p>
+            <p>&nbsp;</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">def</span> <span class="code-class">explore_tech</span>(self, tech_stack):</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">return</span> f"Eagerly learning {tech_stack}..."</p>
+          </div>
+        </div>
+        <!-- Floating icons -->
+        <div class="floating-icon icon-python"><i class="devicon-python-plain"></i></div>
+        <div class="floating-icon icon-sql"><i class="fas fa-database"></i></div>
+        <div class="floating-icon icon-code"><i class="fas fa-code"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       ABOUT ME SECTION (Card-Based Restructuring)
+       ========================================== -->
+  <section id="about" class="section section-blue scroll-reveal">
+    <div class="container">
+      <div class="section-header" style="text-align: center; max-width: none; margin-bottom: 5rem;">
+        <span class="section-tag" style="display: inline-block;">My Journey</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      
+      <div class="grid about-card-grid">
+        <!-- Card 1: Learning Journey -->
+        <div class="about-premium-card">
+          <div class="about-card-icon" style="color: var(--accent-1);"><i class="fas fa-book-open"></i></div>
+          <h4 class="about-card-title">Learning Journey</h4>
+          <p class="about-card-desc">
+            As a student, I focus on applying what I learn by building practical projects. Deeply interested in backend routing, algorithmic execution, and structuring schemas.
+          </p>
+        </div>
+        
+        <!-- Card 2: Career Goal -->
+        <div class="about-premium-card">
+          <div class="about-card-icon" style="color: var(--accent-2);"><i class="fas fa-bullseye"></i></div>
+          <h4 class="about-card-title">Career Goal</h4>
+          <p class="about-card-desc">
+            Seeking an entry-level software or analytical engineering opportunity where I can support builds, learn software standards, and write production-grade code.
+          </p>
+        </div>
+        
+        <!-- Card 3: What I'm Studying -->
+        <div class="about-premium-card">
+          <div class="about-card-icon" style="color: var(--accent-cyan);"><i class="fas fa-graduation-cap"></i></div>
+          <h4 class="about-card-title">Current Learnings</h4>
+          <p class="about-card-desc">
+            Currently mastering <strong>Python scripting basics</strong>, optimizing queries in relational databases, and studying data wrangling and charting tools.
+          </p>
+        </div>
+        
+        <!-- Card 4: Academic Path -->
+        <div class="about-premium-card">
+          <div class="about-card-icon" style="color: var(--accent-pink);"><i class="fas fa-university"></i></div>
+          <h4 class="about-card-title">Education</h4>
+          <p class="about-card-desc">
+            Pursuing a <strong>Bachelor of Computer Applications (BCA)</strong> at Government First Grade College, Raichur (Expected graduation: 2026).
+          </p>
+        </div>
+        
+        <!-- Card 5: Operations Background -->
+        <div class="about-premium-card" style="grid-column: span 2;">
+          <div class="about-card-icon" style="color: #10b981;"><i class="fas fa-chart-line"></i></div>
+          <h4 class="about-card-title">Operations Background</h4>
+          <p class="about-card-desc">
+            My part-time work as an Operations Assistant has refined my <strong>analytical thinking, MS Excel automation modeling, and audit documentation</strong>. I leverage this commercial insight to design database schemas and code structures that align with business logic.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SKILLS SECTION (Category Cards, No Progress Charts)
+       ========================================== -->
+  <section id="skills" class="section scroll-reveal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Expertise</span>
+        <h2 class="section-title">Technical Skills</h2>
+        <p class="section-desc">Technologies I have used and explored in class projects, categorized honestly by current level.</p>
+      </div>
+      
+      <div class="tech-container">
+        <div class="skills-row">
+          <!-- Python -->
+          <div class="skill-item" style="--brand-color: #3776AB; --brand-glow: rgba(55, 118, 171, 0.4);">
+            <i class="devicon-python-plain colored"></i>
+            <span class="skill-label">Python</span>
+          </div>
+          
+          <!-- HTML5 -->
+          <div class="skill-item" style="--brand-color: #E34F26; --brand-glow: rgba(227, 79, 38, 0.4);">
+            <i class="devicon-html5-plain colored"></i>
+            <span class="skill-label">HTML5</span>
+          </div>
+          
+          <!-- CSS3 -->
+          <div class="skill-item" style="--brand-color: #1572B6; --brand-glow: rgba(21, 114, 182, 0.4);">
+            <i class="devicon-css3-plain colored"></i>
+            <span class="skill-label">CSS3</span>
+          </div>
+          
+          <!-- PHP -->
+          <div class="skill-item" style="--brand-color: #777BB4; --brand-glow: rgba(119, 123, 180, 0.4);">
+            <i class="devicon-php-plain colored"></i>
+            <span class="skill-label">PHP</span>
+          </div>
+          
+          <!-- SQL -->
+          <div class="skill-item" style="--brand-color: #003B57; --brand-glow: rgba(0, 59, 87, 0.4);">
+            <i class="fas fa-database" style="color: #003B57;"></i>
+            <span class="skill-label">SQL</span>
+          </div>
+          
+          <!-- MySQL -->
+          <div class="skill-item" style="--brand-color: #4479A1; --brand-glow: rgba(68, 121, 161, 0.4);">
+            <i class="devicon-mysql-plain colored"></i>
+            <span class="skill-label">MySQL</span>
+          </div>
+          
+          <!-- PostgreSQL -->
+          <div class="skill-item" style="--brand-color: #336791; --brand-glow: rgba(51, 103, 145, 0.4);">
+            <i class="devicon-postgresql-plain colored"></i>
+            <span class="skill-label">PostgreSQL</span>
+          </div>
+          
+          <!-- Git -->
+          <div class="skill-item" style="--brand-color: #F05032; --brand-glow: rgba(240, 80, 50, 0.4);">
+            <i class="devicon-git-plain colored"></i>
+            <span class="skill-label">Git</span>
+          </div>
+          
+          <!-- VS Code -->
+          <div class="skill-item" style="--brand-color: #007ACC; --brand-glow: rgba(0, 122, 204, 0.4);">
+            <i class="devicon-vscode-plain colored"></i>
+            <span class="skill-label">VS Code</span>
+          </div>
+          
+          <!-- Microsoft Excel -->
+          <div class="skill-item" style="--brand-color: #107C41; --brand-glow: rgba(16, 124, 65, 0.4);">
+            <i class="far fa-file-excel" style="color: #107C41;"></i>
+            <span class="skill-label">Microsoft Excel</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       "WHY CHOOSE ME" SECTION (Interactive Accordion Grid)
+       ========================================== -->
+  <section id="why-hire" class="section section-blue scroll-reveal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Value</span>
+        <h2 class="section-title">Why Choose Me?</h2>
+        <p class="section-desc">Click on any card to explore how my skills and work ethics add value to your engineering team.</p>
+      </div>
+      
+      <div class="grid why-hire-grid">
+        <!-- Quick Learner -->
+        <div class="why-hire-card" style="--card-accent: var(--accent-1);">
+          <div class="why-hire-card-header">
+            <div class="why-hire-icon"><i class="fas fa-bolt"></i></div>
+            <h4 class="why-hire-title">Quick Learner</h4>
+            <span class="accordion-arrow"><i class="fas fa-chevron-down"></i></span>
+          </div>
+          <div class="why-hire-card-content">
+            <p class="why-hire-desc">
+              I enjoy learning new technologies and can quickly adapt to new tools, programming concepts, and development workflows. I actively practice by building projects and improving my technical skills.
+            </p>
+            <div class="why-hire-highlights">
+              <h5>Highlights:</h5>
+              <ul class="why-hire-bullets">
+                <li>Fast learner</li>
+                <li>Curious mindset</li>
+                <li>Self-motivated</li>
+                <li>Comfortable learning from documentation</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Problem Solver -->
+        <div class="why-hire-card" style="--card-accent: var(--accent-2);">
+          <div class="why-hire-card-header">
+            <div class="why-hire-icon"><i class="fas fa-puzzle-piece"></i></div>
+            <h4 class="why-hire-title">Problem Solver</h4>
+            <span class="accordion-arrow"><i class="fas fa-chevron-down"></i></span>
+          </div>
+          <div class="why-hire-card-content">
+            <p class="why-hire-desc">
+              Tracing syntax logic, diagnosing database connection scopes, and debugging CRUD operations. I approach technical blockers methodically to deliver working, stable applications.
+            </p>
+            <div class="why-hire-highlights">
+              <h5>Highlights:</h5>
+              <ul class="why-hire-bullets">
+                <li>Methodical debugger</li>
+                <li>Patient logical thinker</li>
+                <li>Trace exceptions step-by-step</li>
+                <li>Focused on resolving root causes</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Team Player -->
+        <div class="why-hire-card" style="--card-accent: var(--accent-cyan);">
+          <div class="why-hire-card-header">
+            <div class="why-hire-icon"><i class="fas fa-users"></i></div>
+            <h4 class="why-hire-title">Team Player</h4>
+            <span class="accordion-arrow"><i class="fas fa-chevron-down"></i></span>
+          </div>
+          <div class="why-hire-card-content">
+            <p class="why-hire-desc">
+              Enthusiastic about collaborating in version controls, explaining layouts, and absorbing guidance. Eager to align commits with team schedules and support collective goals.
+            </p>
+            <div class="why-hire-highlights">
+              <h5>Highlights:</h5>
+              <ul class="why-hire-bullets">
+                <li>Active Git collaborator</li>
+                <li>Transparent communicator</li>
+                <li>Open to receive code reviews</li>
+                <li>Eager to support colleagues</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Analytical Thinking -->
+        <div class="why-hire-card" style="--card-accent: var(--accent-pink);">
+          <div class="why-hire-card-header">
+            <div class="why-hire-icon"><i class="fas fa-brain"></i></div>
+            <h4 class="why-hire-title">Analytical Thinking</h4>
+            <span class="accordion-arrow"><i class="fas fa-chevron-down"></i></span>
+          </div>
+          <div class="why-hire-card-content">
+            <p class="why-hire-desc">
+              Leverages accounting audit practices to check data entries, construct database tables, and verify output arrays. Focuses on data integrity and database query accuracy.
+            </p>
+            <div class="why-hire-highlights">
+              <h5>Highlights:</h5>
+              <ul class="why-hire-bullets">
+                <li>Excel modeling capabilities</li>
+                <li>High attention to detail</li>
+                <li>Structural schema designer</li>
+                <li>Verify query performance</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Adaptable -->
+        <div class="why-hire-card" style="--card-accent: #10b981;">
+          <div class="why-hire-card-header">
+            <div class="why-hire-icon"><i class="fas fa-sliders-h"></i></div>
+            <h4 class="why-hire-title">Adaptable</h4>
+            <span class="accordion-arrow"><i class="fas fa-chevron-down"></i></span>
+          </div>
+          <div class="why-hire-card-content">
+            <p class="why-hire-desc">
+              Open to switching tools, programming environments, systems, or scripts based on project specifications. Ready to adjust my work to match new team workflows.
+            </p>
+            <div class="why-hire-highlights">
+              <h5>Highlights:</h5>
+              <ul class="why-hire-bullets">
+                <li>Fast tool adoption</li>
+                <li>Versatile skill focus</li>
+                <li>Open to project pivots</li>
+                <li>Learn-as-you-go attitude</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Always Learning -->
+        <div class="why-hire-card" style="--card-accent: #f59e0b;">
+          <div class="why-hire-card-header">
+            <div class="why-hire-icon"><i class="fas fa-graduation-cap"></i></div>
+            <h4 class="why-hire-title">Always Learning</h4>
+            <span class="accordion-arrow"><i class="fas fa-chevron-down"></i></span>
+          </div>
+          <div class="why-hire-card-content">
+            <p class="why-hire-desc">
+              Committed to regular online courses, building practice scripts, and expanding computational logic. Actively expanding my backend, scripting, and analytics basics.
+            </p>
+            <div class="why-hire-highlights">
+              <h5>Highlights:</h5>
+              <ul class="why-hire-bullets">
+                <li>Complete online certifications</li>
+                <li>Regular code practice</li>
+                <li>Eager to receive mentorship</li>
+                <li>Continuous knowledge expansion</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       STATISTICS BAR (Vibrant Gradient Panel)
+       ========================================== -->
+  <section id="stats" class="stats-bar scroll-reveal">
+    <div class="container grid stats-grid">
+      <!-- Graduation Year -->
+      <div class="stat-box">
+        <span class="stat-number" data-target="2026">0</span>
+        <span class="stat-label">BCA Graduation</span>
+      </div>
+      
+      <!-- Tech Explored -->
+      <div class="stat-box">
+        <span class="stat-number" data-target="6">0</span>
+        <span class="stat-label">Tech Explored</span>
+      </div>
+      
+      <!-- Projects Planned -->
+      <div class="stat-box">
+        <span class="stat-number" data-target="5">0</span>
+        <span class="stat-label">Projects Planned</span>
+      </div>
+      
+      <!-- Open to work status -->
+      <div class="stat-box">
+        <span class="stat-number" data-target="1">0</span>
+        <span class="stat-label">Open to Work</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       EXPERIENCE & EDUCATION TIMELINE (Vibrant Nodes)
+       ========================================== -->
+  <section id="experience" class="section scroll-reveal">
+    <div class="container grid timeline-grid">
+      <!-- Studies side -->
+      <div>
+        <h3 class="timeline-title-wrap">
+          <i class="fas fa-graduation-cap"></i>
+          <span>Academic Timeline</span>
+        </h3>
+        <div class="timeline-v">
+          <div class="timeline-node">
+            <span class="timeline-dot-indicator"></span>
+            <div class="timeline-panel">
+              <div class="timeline-tag-row">
+                <span class="timeline-date-tag">2023 - 2026 (Expected)</span>
+              </div>
+              <h4 class="timeline-role">Bachelor of Computer Applications (BCA)</h4>
+              <p class="timeline-entity">Government First Grade College, Raichur</p>
+              <p class="timeline-body-text">Studying software concepts, database relations, data structures, and foundational programming logic.</p>
+              <ul class="timeline-bullet-list">
+                <li>Studying core Python syntax and MySQL configurations.</li>
+                <li>Structuring procedural SQL queries and PHP scripts.</li>
+                <li>Developing basic data visualizations and cleaning structures in MS Excel.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Operations side -->
+      <div>
+        <h3 class="timeline-title-wrap">
+          <i class="fas fa-briefcase"></i>
+          <span>Professional Experience</span>
+        </h3>
+        <div class="timeline-v">
+          <div class="timeline-node">
+            <span class="timeline-dot-indicator"></span>
+            <div class="timeline-panel">
+              <div class="timeline-tag-row">
+                <span class="timeline-date-tag">June 2022 - Present</span>
+              </div>
+              <h4 class="timeline-role">Accounting & Operations Assistant (Part-Time)</h4>
+              <p class="timeline-entity">Mushasib Tax Consultancy, Raichur</p>
+              <p class="timeline-body-text">Maintaining database inputs, sorting files, and preparing monthly operation logs.</p>
+              <ul class="timeline-bullet-list">
+                <li><strong>Problem Solving:</strong> Cross-checked arithmetic inputs on client bookkeeping files to identify records mistakes.</li>
+                <li><strong>Documentation & Reporting:</strong> Compiled quarterly status charts and summary logs using MS Excel logic formulas.</li>
+                <li><strong>Accuracy:</strong> Handled client documentation pipelines, keeping registers up to date with federal compliance rules.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       PROJECTS SHOWCASE (Vibrant Screen layouts)
+       ========================================== -->
+  <section id="projects" class="section section-blue scroll-reveal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Featured Work</span>
+        <h2 class="section-title">My Projects</h2>
+      </div>
+      
+      <div class="grid projects-grid-wrap">
+        <!-- Main Project -->
+        <div class="project-card-premium">
+          <div class="project-visual-side">
+            <img src="car_rental_mockup.png" alt="Car Rental Portal Laptop Mockup" class="project-media">
+          </div>
+          <div class="project-details-side">
+            <div class="project-tech-badges">
+              <span class="project-tech-tag">PHP</span>
+              <span class="project-tech-tag">MySQL</span>
+              <span class="project-tech-tag">HTML</span>
+              <span class="project-tech-tag">CSS</span>
+            </div>
+            <h3 class="project-card-title">Car Rental Portal</h3>
+            <p class="project-card-desc">
+              A responsive CRUD booking portal built to manage catalog configurations, reservation entries, user sessions, and database transactional updates.
+            </p>
+            <div class="project-reflection-grid">
+              <div class="reflection-box">
+                <h5>Challenges</h5>
+                <p>Handling SQL booking scheduling constraints and coding unified responsive columns in CSS styling templates.</p>
+              </div>
+              <div class="reflection-box">
+                <h5>What I Learned</h5>
+                <p>Normalizing databases, coding prepared statements to safeguard inputs, and passing active user session metrics.</p>
+              </div>
+            </div>
+            <div class="project-btn-row">
+              <button class="btn btn-secondary btn-disabled" disabled><i class="fab fa-github"></i> Repository Link</button>
+              <button class="btn btn-secondary btn-disabled" disabled><i class="fas fa-external-link-alt"></i> Live Demo Link</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Upcoming roadmaps -->
+      <h3 class="future-projects-subheading">
+        <i class="fas fa-magic"></i>
+        <span>Upcoming Projects (Roadmap)</span>
+      </h3>
+      <div class="grid future-projects-grid">
+        <!-- Card 1: Expense Tracker -->
+        <div class="future-project-card">
+          <div class="future-project-icon"><i class="fas fa-wallet"></i></div>
+          <h4 class="future-project-title">Expense Tracker</h4>
+          <p class="future-project-desc">A Python console workbook integrating SQLite to organize daily logs, sum monthly charts, and output calculations.</p>
+          <span class="future-project-badge">Coming Soon</span>
+        </div>
+        
+        <!-- Card 2: Student Management System -->
+        <div class="future-project-card">
+          <div class="future-project-icon"><i class="fas fa-user-graduate"></i></div>
+          <h4 class="future-project-title">Student Manager</h4>
+          <p class="future-project-desc">An OO Python application configuring data lists and database relations using PostgreSQL.</p>
+          <span class="future-project-badge">Coming Soon</span>
+        </div>
+        
+        <!-- Card 3: Weather App -->
+        <div class="future-project-card">
+          <div class="future-project-icon"><i class="fas fa-cloud-sun"></i></div>
+          <h4 class="future-project-title">Weather App</h4>
+          <p class="future-project-desc">A responsive layout using JavaScript to fetch and display weather attributes from public APIs.</p>
+          <span class="future-project-badge">Coming Soon</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CONTACT SECTION (Let's Build Banner)
+       ========================================== -->
+  <section id="contact" class="section scroll-reveal" style="background: linear-gradient(135deg, var(--bg-tertiary) 0%, var(--bg-secondary) 100%);">
+    <div class="container">
+      <div class="section-header" style="text-align: center; max-width: none; margin-bottom: 5rem;">
+        <span class="section-tag" style="display: inline-block;">Collaboration</span>
+        <h2 class="section-title">Let's Build Something Amazing Together</h2>
+        <p class="section-desc">Eager to connect for training programs, entry-level opportunities, or student collaborations.</p>
+      </div>
+      
+      <div class="grid contact-layout">
+        <!-- Contact details -->
+        <div class="contact-meta-cards">
+          <!-- Email -->
+          <a href="mailto:parvez25musharaf@gmail.com" class="contact-meta-card">
+            <div class="contact-meta-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-meta-info">
+              <span class="contact-meta-lbl">Email</span>
+              <span class="contact-meta-val">parvez25musharaf@gmail.com</span>
+            </div>
+          </a>
+          
+          <!-- Call -->
+          <a href="tel:+918088463743" class="contact-meta-card">
+            <div class="contact-meta-icon"><i class="fas fa-phone"></i></div>
+            <div class="contact-meta-info">
+              <span class="contact-meta-lbl">Phone</span>
+              <span class="contact-meta-val">+91 8088463743</span>
+            </div>
+          </a>
+          
+          <!-- Location -->
+          <div class="contact-meta-card">
+            <div class="contact-meta-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-meta-info">
+              <span class="contact-meta-lbl">Location</span>
+              <span class="contact-meta-val">Raichur, Karnataka, India</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Form panel -->
+        <div class="contact-form-panel">
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group-custom">
+                <input type="text" id="form-name" class="input-custom" placeholder=" " required>
+                <label for="form-name" class="label-custom">Full Name</label>
+              </div>
+              
+              <div class="form-group-custom">
+                <input type="email" id="form-email" class="input-custom" placeholder=" " required>
+                <label for="form-email" class="label-custom">Email Address</label>
+              </div>
+            </div>
+            
+            <div class="form-group-custom">
+              <textarea id="form-message" class="input-custom" placeholder=" " required></textarea>
+              <label for="form-message" class="label-custom">Message Details</label>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" style="border: none;">
+              <span>Send Message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer-bar">
+    <div class="container footer-content">
+      <a href="#home" class="logo" style="justify-content: center;">PM<span class="logo-code">()</span></a>
+      <div class="footer-social-row">
+        <a href="mailto:parvez25musharaf@gmail.com" class="footer-social-btn" aria-label="Email Parvez"><i class="fas fa-envelope"></i></a>
+        <a href="tel:+918088463743" class="footer-social-btn" aria-label="Call Parvez"><i class="fas fa-phone"></i></a>
+      </div>
+      <p class="footer-copy">
+        &copy; 2026 Parvez Musharraf. All rights reserved. <br>
+        Designed & Developed by Parvez Musharraf
+      </p>
+    </div>
+  </footer>
+
+  <!-- Toast Banner alert -->
+  <div id="toast-banner" class="toast-banner">
+    <i class="fas fa-check-circle toast-banner-icon"></i>
+    <span class="toast-banner-text">Success Message</span>
+  </div>
+
+  <!-- JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
