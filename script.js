@@ -238,4 +238,62 @@ document.addEventListener('DOMContentLoaded', () => {
       toastBanner.classList.remove('visible');
     }, 4000);
   }
+
+  // ==========================================
+  // 8. RESUME DOWNLOAD & DROPDOWN SYSTEM
+  // ==========================================
+  const resumeMainBtn = document.querySelector('.resume-main-btn');
+  const resumeToggleBtn = document.getElementById('resume-toggle');
+  const resumeMenu = document.getElementById('resume-menu');
+
+  if (resumeMainBtn) {
+    resumeMainBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      
+      const icon = resumeMainBtn.querySelector('i');
+      const text = resumeMainBtn.querySelector('span');
+      
+      if (icon && text) {
+        const originalIconClass = icon.className;
+        const originalText = text.textContent;
+        
+        // Show loading state
+        icon.className = 'fas fa-spinner fa-spin';
+        text.textContent = 'Preparing...';
+        resumeMainBtn.style.pointerEvents = 'none';
+        
+        setTimeout(() => {
+          // Restore state
+          icon.className = originalIconClass;
+          text.textContent = originalText;
+          resumeMainBtn.style.pointerEvents = 'auto';
+          
+          // Trigger download programmatically
+          const link = document.createElement('a');
+          link.href = resumeMainBtn.getAttribute('href');
+          link.download = resumeMainBtn.getAttribute('download');
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+        }, 800);
+      }
+    });
+  }
+
+  if (resumeToggleBtn && resumeMenu) {
+    resumeToggleBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      resumeMenu.classList.toggle('show');
+    });
+
+    document.addEventListener('click', () => {
+      resumeMenu.classList.remove('show');
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        resumeMenu.classList.remove('show');
+      }
+    });
+  }
 });
