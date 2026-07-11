@@ -1,11 +1,11 @@
-# Parvez Musharraf | Developer Portfolio
+# Parvez Musharaf | Developer Portfolio
 
 Welcome to my personal developer portfolio! This website is designed to highlight my academic background, technical skills, core traits, and practical projects as I seek entry-level opportunities.
 
 ---
 
 ## 🚀 Profile Overview
-- **Name**: Parvez Musharraf
+- **Name**: Parvez Musharaf
 - **Roles**: Python Developer (Fresher) | Backend Developer (Fresher) | Web Developer (Fresher) | Data Analyst (Entry Level)
 - **Education**: Bachelor of Computer Applications (BCA) — Expected 2026
 - **Location**: Raichur, Karnataka, India
@@ -55,7 +55,7 @@ My stack is presented honestly without progress charts, focusing on technology g
 To launch the website on your local machine:
 1. Clone the repository:
    ```bash
-   git clone https://github.com/parvez25musharaf-lang/portfolio.git
+   git clone https://github.com/parvez25musharaf/portfolio.git
    ```
 2. Navigate to the project directory:
    ```bash

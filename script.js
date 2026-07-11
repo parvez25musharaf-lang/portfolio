@@ -1,5 +1,5 @@
 /* 
-  PARVEZ MUSHARRAF - PORTFOLIO JAVASCRIPT (BRIGHT EDITION)
+  PARVEZ MUSHARAF - PORTFOLIO JAVASCRIPT (BRIGHT EDITION)
   Implements Roles Typing, Tech Stack Filters, Stats Counter, Scroll Spy, & Form Alerts
 */
 
